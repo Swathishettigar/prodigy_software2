@@ -124,7 +124,3 @@ This project helps you understand:
 
 **Swathi Shettigar**
 BCA Student
-
-
-
-Tell me which version you need 😊
